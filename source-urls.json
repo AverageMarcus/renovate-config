@@ -133,6 +133,7 @@
         "^rg.fr-par.scw.cloud\\/averagemarcus-private\\/.+"
       ],
       "platformAutomerge": true,
+      "automerge": true,
       "groupName": "AverageMarcus's Images"
     }
   ]
