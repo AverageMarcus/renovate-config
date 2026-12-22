@@ -126,6 +126,14 @@
       ],
       "sourceUrl": "https://github.com/xiao-villamor/PrintStash",
       "groupName": "Printstash"
+    },
+    {
+      "packagePatterns": [
+        "^rg.fr-par.scw.cloud\\/averagemarcus\\/.+",
+        "^rg.fr-par.scw.cloud\\/averagemarcus-private\\/.+"
+      ],
+      "platformAutomerge": true,
+      "groupName": "AverageMarcus's Images"
     }
   ]
 }
